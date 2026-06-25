@@ -1,0 +1,17 @@
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+torch>=2.6.0  # 记得带上你们适用的 CUDA 版本号
+numpy>=2.0.0
+pandas>=2.0.0
+openai>=1.55.0  # 用于调用 DeepSeek
+sqlalchemy>=2.0.0
+asyncpg>=0.31.0
+pydantic-settings
+# ChromaDB RAG向量库依赖
+langchain
+langchain-community
+sentence-transformers
+chromadb
+pypdf2
+python-docx
